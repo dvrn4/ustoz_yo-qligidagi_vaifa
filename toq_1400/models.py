@@ -1,0 +1,13 @@
+from django.db import models
+
+class Film(models.Model):
+    title = models.CharField(max_length=200)
+    genre = models.CharField(max_length=100)
+    year = models.IntegerField()
+    rating = models.FloatField()
+
+    def __str__(self):
+        return f"{self.title} ({self.year})"
+
+
+# Create your models here.
